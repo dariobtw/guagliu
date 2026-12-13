@@ -1,0 +1,24 @@
+{
+  "name": "Guagliú",
+  "author": "Dario, btw",
+  "color": [
+    "#232325",
+    "#b03b3b",
+    "#7c9e42",
+    "#de935f",
+    "#4575a8",
+    "#8d3ea7",
+    "#38b4b2",
+    "#a6aaaf",
+    "#424245",
+    "#c85555",
+    "#99ba60",
+    "#f0c674",
+    "#6d90bd",
+    "#a25eb8",
+    "#75c9c8",
+    "#bbbec2"
+  ],
+  "foreground": "#efefed",
+  "background": "#0d0d0d"
+}
